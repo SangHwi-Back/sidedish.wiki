@@ -14,7 +14,7 @@
 
 ## 2. Commit Message 작성 규칙
 ```
-[커밋 타입] 커밋 제목 (#이슈번호)
+[커밋 타입] 커밋 제목 (SangHwi-Back/sidedish#이슈번호)
 
 - 세부 내용1
 - 세부 내용2
@@ -22,6 +22,12 @@
     
 예시) [Feat] 기능 추가 (#1)
 ```
+
+예시 : 이슈번호가 1번일 경우
+
+```[Feat] Test Commit (SangHwi-Back/sidedish#1)```
+
+참고링크 : [Link PR to issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)
 
 ## 3. Commit Convention
 | 커밋 타입  | 설명                                          |
